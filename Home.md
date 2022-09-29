@@ -7,3 +7,5 @@ Google maps: https://goo.gl/maps/Fh4KVzse7R66E9aR8
 The purpose of this map project is to bring the region to life in a way that all FS22 players can enjoy a different farming opportunity. All normal FS22 base game options are intended to be available, and not to be restrictive to the actual farming history of the area. Where appropriate, some measure of tailoring can be looked at for non-traditional crops to offer 'what-if' scenarios consistent with the theme, however these must be balanced with options that will still allow players to fairly and enjoyably farm all crops.
 
 A large target area would stretch from the Bolangum railway station to the west of Wallaloo, out to the Mount Bolangum Nature Reserve in the east. This would broadly cover the towns of Wallaloo, Wallaloo East and Kanya, with rail, river and forestry. This would most likely require a 4x map size.
+
+A side objective is to make this map distinctive different from the existing Western Australia / Southern Cross Station maps, which are characterised by enormous fields and distances.
